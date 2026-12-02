@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kzpelectric.com/sitemap.xml
